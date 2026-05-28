@@ -1,0 +1,1059 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Leo Cano Íntimo · Lencería en Roquetas de Mar</title>
+<meta name="description" content="Lencería, bañadores, homewear, calcetines y perfumes en C/ Real 37, Roquetas de Mar. Calvin Klein, Lacoste, Selmark, Nuria Ferrer, Aznar Innova, Parfums Saphir y más. Asesoramiento personalizado." />
+<meta name="theme-color" content="#8E1B32" />
+<link rel="canonical" href="https://leocanointimo.com/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_ES" />
+<meta property="og:site_name" content="Leo Cano Íntimo" />
+<meta property="og:title" content="Leo Cano Íntimo · Lencería en Roquetas de Mar" />
+<meta property="og:description" content="Desde 1994. Marcas premium, asesoramiento personalizado y trato de toda la vida. C/ Real 37, Roquetas de Mar." />
+<meta property="og:url" content="https://leocanointimo.com/" />
+<meta property="og:image" content="https://leocanointimo.com/img/escaparate.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="img/favicon.png" />
+<link rel="apple-touch-icon" href="img/favicon.png" />
+
+<!-- Preload critical -->
+<link rel="preload" as="image" href="img/escaparate.jpg" fetchpriority="high" />
+<link rel="preload" as="image" href="img/logo-transparent.png" />
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          burgundy: { 50:'#fbeef1', 100:'#f4d2db', 200:'#e8a5b6', 300:'#d97a91', 400:'#b73e5a', 500:'#8E1B32', 600:'#761729', 700:'#5e1220', 800:'#3f0c16', 900:'#2e0911' },
+          silver:   { 100:'#ECECEC', 200:'#D9D9DC', 300:'#C9C9CC', 400:'#A8A8AC', 500:'#9A9A9F', 600:'#787880', 700:'#5F5F63' },
+          bone:     { 50:'#FBF8F4', 100:'#F4EFE7', 200:'#E8DFD0' },
+          ink:      { 950:'#050506', 900:'#0B0B0C', 800:'#141416', 700:'#1F1F22' },
+        },
+        fontFamily: {
+          display: ['Jost','"SF Pro Display"','-apple-system','sans-serif'],
+          sans:    ['Jost','Inter','-apple-system','sans-serif'],
+          serif:   ['"Cormorant Garamond"','Georgia','serif'],
+        },
+        boxShadow: {
+          'soft': '0 10px 40px -10px rgba(11,11,12,.18)',
+          'plush': '0 30px 80px -30px rgba(11,11,12,.4)',
+          'glow-burgundy': '0 0 0 1px rgba(142,27,50,.35), 0 0 24px rgba(142,27,50,.55)',
+        },
+      }
+    }
+  }
+</script>
+
+<!-- Fonts: Jost (geometric, fine, spaced — matches the logo) + Cormorant accent -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Jost', system-ui, sans-serif;
+    background: #FBF8F4; color: #0B0B0C;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* === Typography that armonizes with the LOGO ===
+     Logo uses: geometric sans, thin, with extra-wide tracking on "intimo".
+     We mirror that with Jost light/regular + heavy letter-spacing on labels. */
+  .display { font-family: 'Jost', sans-serif; font-weight: 300; letter-spacing: -.02em; }
+  .display-thin { font-family: 'Jost', sans-serif; font-weight: 200; letter-spacing: -.01em; }
+  .accent-serif { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; }
+  .tracked { letter-spacing: .28em; text-transform: uppercase; }
+  .tracked-wide { letter-spacing: .42em; text-transform: uppercase; }
+
+  /* Cream texture */
+  .bg-grain {
+    background-image:
+      radial-gradient(circle at 18% 12%, rgba(142,27,50,.04), transparent 38%),
+      radial-gradient(circle at 82% 88%, rgba(11,11,12,.04), transparent 45%);
+  }
+
+  /* Eyebrow label, brand-consistent */
+  .eyebrow {
+    display:inline-flex; align-items:center; gap:.8rem;
+    font-family: 'Jost', sans-serif; font-weight: 500;
+    font-size: .68rem; letter-spacing: .42em; text-transform: uppercase;
+    color:#8E1B32;
+  }
+  .eyebrow::before { content:""; width:36px; height:1px; background: currentColor; opacity:.7; }
+  .eyebrow.light { color:#d97a91; }
+
+  /* Section titles */
+  .section-title {
+    font-family: 'Jost', sans-serif; font-weight: 300;
+    font-size: clamp(1.9rem, 5vw, 4rem);
+    line-height: 1.08; letter-spacing: -.025em;
+    color:#0B0B0C;
+  }
+  .section-title em { font-style: italic; font-family: 'Cormorant Garamond', serif; color:#8E1B32; font-weight: 400; }
+
+  /* Buttons */
+  .btn-primary {
+    display:inline-flex; align-items:center; gap:.6rem;
+    padding: 1rem 1.7rem;
+    background:#8E1B32; color:#FBF8F4;
+    border-radius: 999px;
+    font-weight: 400; font-size: .92rem; letter-spacing: .08em; text-transform: uppercase;
+    transition: all .3s ease;
+    box-shadow: 0 14px 32px -14px rgba(142,27,50,.7);
+  }
+  .btn-primary:hover { background:#761729; transform: translateY(-2px); box-shadow: 0 22px 48px -16px rgba(142,27,50,.85); }
+  .btn-primary svg { transition: transform .3s ease; }
+  .btn-primary:hover svg { transform: translateX(3px); }
+
+  .btn-ghost {
+    display:inline-flex; align-items:center; gap:.6rem;
+    padding: 1rem 1.7rem;
+    border: 1px solid rgba(11,11,12,.22);
+    border-radius: 999px;
+    color:#0B0B0C; background: rgba(255,255,255,.5);
+    font-weight: 400; font-size: .92rem; letter-spacing: .08em; text-transform: uppercase;
+    transition: all .3s ease;
+    backdrop-filter: blur(6px);
+  }
+  .btn-ghost:hover { border-color:#8E1B32; color:#8E1B32; background: rgba(255,255,255,.85); transform: translateY(-2px); }
+
+  .btn-light {
+    display:inline-flex; align-items:center; gap:.6rem;
+    padding: .95rem 1.5rem;
+    border: 1px solid rgba(251,248,244,.3);
+    border-radius: 999px;
+    color:#FBF8F4; background: rgba(251,248,244,.08);
+    font-weight: 400; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase;
+    transition: all .3s ease;
+    backdrop-filter: blur(8px);
+  }
+  .btn-light:hover { border-color:#d97a91; background: rgba(142,27,50,.18); }
+
+  /* Header */
+  .nav-link { position: relative; transition: color .25s ease; font-size:.78rem; letter-spacing:.22em; text-transform:uppercase; }
+  .nav-link::after {
+    content:""; position:absolute; left:0; right:0; bottom:-6px;
+    height:1px; background:#8E1B32; transform: scaleX(0); transform-origin: center;
+    transition: transform .3s ease;
+  }
+  .nav-link:hover { color:#8E1B32; }
+  .nav-link:hover::after { transform: scaleX(1); }
+
+  /* HERO */
+  .hero-bg {
+    position: absolute; inset: 0;
+    background-image: url('img/escaparate.jpg');
+    background-size: cover; background-position: center 35%;
+    transform: scale(1.05);
+  }
+  .hero-overlay {
+    position: absolute; inset:0;
+    background:
+      linear-gradient(180deg, rgba(11,11,12,.65) 0%, rgba(11,11,12,.35) 25%, rgba(11,11,12,.25) 55%, rgba(11,11,12,.85) 100%),
+      linear-gradient(115deg, rgba(46,9,17,.55) 0%, transparent 55%);
+  }
+  .hero-vignette {
+    position: absolute; inset:0; pointer-events:none;
+    background: radial-gradient(ellipse at center, transparent 35%, rgba(11,11,12,.45) 100%);
+  }
+
+  /* Watermark L */
+  .l-watermark {
+    position:absolute; pointer-events:none;
+    font-family:'Jost', sans-serif; font-weight: 200;
+    line-height: 1; opacity:.05;
+    color: #8E1B32;
+  }
+
+  /* Category card */
+  .cat-card {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid rgba(11,11,12,.08);
+    transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s ease, border-color .35s ease;
+  }
+  .cat-card:hover { transform: translateY(-6px); box-shadow: 0 28px 70px -28px rgba(142,27,50,.35); border-color: rgba(142,27,50,.4); }
+  .cat-card .cover { transition: transform .8s ease; }
+  .cat-card:hover .cover { transform: scale(1.06); }
+
+  /* Carousel — scroll-snap mobile, grid desktop */
+  .scroller {
+    display: flex; gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding: .5rem .25rem 2rem;
+    scroll-padding-left: 1.25rem;
+    overscroll-behavior-x: contain;
+  }
+  .scroller::-webkit-scrollbar { display: none; }
+  .scroller { scrollbar-width: none; }
+  .scroller > * { scroll-snap-align: start; flex: 0 0 84%; }
+  @media (min-width: 480px) { .scroller > * { flex: 0 0 72%; } .scroller { gap: 1.25rem; } }
+  @media (min-width: 640px) { .scroller > * { flex: 0 0 46%; } }
+  @media (min-width: 1024px) { .scroller > * { flex: 0 0 30%; } }
+
+  /* Marquee */
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .marquee-track { animation: marquee 42s linear infinite; will-change: transform; }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+
+  /* Brand pills */
+  .brand-pill {
+    display:inline-flex; align-items:center; gap:.55rem;
+    padding:.65rem 1.3rem;
+    border:1px solid rgba(251,248,244,.18);
+    border-radius:999px;
+    font-family:'Jost', sans-serif; font-weight: 300;
+    font-size:.95rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    background: rgba(251,248,244,.04);
+    backdrop-filter: blur(8px);
+    transition: all .3s ease;
+    white-space: nowrap;
+    color:#FBF8F4;
+  }
+  .brand-pill::before { content:""; width:5px; height:5px; border-radius:999px; background:#d97a91; }
+  .brand-pill:hover { border-color:#d97a91; color:#fff; background: rgba(142,27,50,.15); }
+
+  /* Reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal, .marquee-track { transition: none; animation: none; opacity: 1; transform: none; }
+  }
+
+  /* Glow pulse for Javi badge */
+  @keyframes glowPulse {
+    0%,100% { box-shadow: 0 0 0 1px rgba(217,122,145,.35), 0 0 12px rgba(142,27,50,.45), 0 0 28px rgba(142,27,50,.25); }
+    50%     { box-shadow: 0 0 0 1px rgba(217,122,145,.6),  0 0 24px rgba(142,27,50,.7),  0 0 48px rgba(142,27,50,.4);  }
+  }
+  .javi-badge {
+    display:inline-flex; align-items:center; gap:.55rem;
+    padding: .55rem 1.05rem; border-radius: 999px;
+    background: linear-gradient(135deg, #1a0d11, #2e0911 60%, #1a0d11);
+    color: #F4D2DB;
+    font-family: 'Jost', sans-serif; font-weight: 400;
+    font-size: .78rem; letter-spacing: .12em; text-transform: uppercase;
+    text-decoration: none;
+    animation: glowPulse 3.2s ease-in-out infinite;
+    transition: transform .2s ease;
+  }
+  .javi-badge:hover { transform: translateY(-2px) scale(1.03); color:#fff; }
+  .javi-badge .dot { width:7px; height:7px; border-radius:999px; background:#d97a91; box-shadow: 0 0 10px #8E1B32; }
+  @media (prefers-reduced-motion: reduce) { .javi-badge { animation: none; box-shadow: 0 0 0 1px rgba(217,122,145,.5), 0 0 16px rgba(142,27,50,.5); } }
+
+  /* Hairlines */
+  .hairline { background: linear-gradient(90deg, transparent, rgba(11,11,12,.18), transparent); height:1px; }
+  .hairline-light { background: linear-gradient(90deg, transparent, rgba(251,248,244,.18), transparent); height:1px; }
+  .hairline-burgundy { background: linear-gradient(90deg, transparent, rgba(142,27,50,.55), transparent); height:1px; }
+
+  /* Map frame */
+  .map-frame { border-radius: 24px; overflow: hidden; box-shadow: 0 28px 70px -32px rgba(11,11,12,.4); }
+
+  /* Star color */
+  .star { color:#c9952a; }
+
+  /* Stat badge */
+  .stat-pill {
+    display:inline-flex; align-items:center; gap:.7rem;
+    padding: .55rem 1rem; border-radius:999px;
+    background: rgba(251,248,244,.07);
+    border: 1px solid rgba(251,248,244,.18);
+    font-size:.78rem; letter-spacing:.18em; text-transform: uppercase;
+    color:#FBF8F4; backdrop-filter: blur(8px);
+  }
+
+  /* Scroll cue */
+  @keyframes scrollCue { 0%,100% { transform: translateY(0); opacity:.65; } 50% { transform: translateY(8px); opacity:1; } }
+  .scroll-cue { animation: scrollCue 2.4s ease-in-out infinite; }
+
+  /* Mobile nav */
+  .mobile-nav { transition: opacity .25s ease, transform .25s ease; }
+  .mobile-nav[hidden] { display: none; }
+
+  /* Mobile-tight refinements */
+  @media (max-width: 480px) {
+    .display { font-size: clamp(1.1rem, 5vw, 1.5rem); }
+    .section-title { font-size: clamp(1.7rem, 7.5vw, 2.4rem) !important; line-height: 1.1; }
+    .scroll-cue { display: none; }
+    .l-watermark { font-size: 12rem !important; }
+    /* Slightly smaller padding/space for stacked sections */
+    main section { scroll-margin-top: 70px; }
+  }
+
+  /* Avoid horizontal scroll from L watermark / marquee */
+  section { overflow-x: clip; }
+
+  /* Better tap targets on mobile */
+  a, button { -webkit-tap-highlight-color: rgba(142,27,50,.12); }
+</style>
+</head>
+
+<body class="bg-bone-50 bg-grain">
+
+<!-- JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "Leo Cano Íntimo",
+  "description": "Lencería, ropa interior, bañadores, homewear y perfumes en Roquetas de Mar. Marcas premium y asesoramiento personalizado desde 1994.",
+  "foundingDate": "1994",
+  "image": "https://leocanointimo.com/img/escaparate.jpg",
+  "logo": "https://leocanointimo.com/img/logo.png",
+  "url": "https://leocanointimo.com/",
+  "telephone": "+34950324351",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "C. Real, 37",
+    "addressLocality": "Roquetas de Mar",
+    "addressRegion": "Almería",
+    "postalCode": "04740",
+    "addressCountry": "ES"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 36.7644, "longitude": -2.6147 },
+  "sameAs": [
+    "https://www.instagram.com/leocanointimo",
+    "https://www.facebook.com/leocanointimo"
+  ],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "13:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "17:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "13:30" }
+  ],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "3", "bestRating": "5", "worstRating": "1" },
+  "review": [
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Ana Belén Oliván Arjona" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "Ideal, merece la pena visitarla"
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Manuel Cardosa" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "La mejor Lencería de Roquetas!"
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Liliana Calvo Rúa" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "5 estrellas"
+    }
+  ]
+}
+</script>
+
+<!-- ====== HEADER ====== -->
+<header class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-bone-50/70 border-b border-black/5">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
+    <a href="#top" class="flex items-center" aria-label="Leo Cano Íntimo, inicio">
+      <img src="img/logo-transparent.png" alt="Leo Cano Íntimo" class="h-10 sm:h-12 w-auto" />
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-10 text-ink-900/80">
+      <a href="#categorias" class="nav-link">Categorías</a>
+      <a href="#marcas" class="nav-link">Marcas</a>
+      <a href="#tienda" class="nav-link">La tienda</a>
+      <a href="#resenas" class="nav-link">Reseñas</a>
+      <a href="#visitanos" class="nav-link">Visítanos</a>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <a href="tel:+34950324351" class="hidden sm:inline-flex items-center gap-2 text-sm font-medium text-burgundy-500 hover:text-burgundy-600 tracked" style="letter-spacing:.12em;font-size:.75rem">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+        950 32 43 51
+      </a>
+      <button id="navToggle" class="lg:hidden w-10 h-10 grid place-items-center rounded-full border border-black/15" aria-label="Abrir menú">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile nav -->
+  <div id="mobileNav" hidden class="mobile-nav lg:hidden bg-bone-50 border-t border-black/5">
+    <nav class="max-w-7xl mx-auto px-5 py-5 flex flex-col gap-4 text-ink-900/85">
+      <a href="#categorias" class="nav-link py-2">Categorías</a>
+      <a href="#marcas" class="nav-link py-2">Marcas</a>
+      <a href="#tienda" class="nav-link py-2">La tienda</a>
+      <a href="#resenas" class="nav-link py-2">Reseñas</a>
+      <a href="#visitanos" class="nav-link py-2">Visítanos</a>
+      <a href="tel:+34950324351" class="nav-link py-2 text-burgundy-500">950 32 43 51</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ====== HERO ====== -->
+<section class="relative h-[100svh] min-h-[680px] flex flex-col text-bone-50 overflow-hidden">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="hero-vignette" aria-hidden="true"></div>
+
+  <!-- Top row: badge anchored above header safe zone -->
+  <div class="relative max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-10 pt-24 sm:pt-32 reveal">
+    <div class="stat-pill inline-flex" style="font-size:.65rem;letter-spacing:.18em">
+      <span class="w-1.5 h-1.5 rounded-full bg-burgundy-300 animate-pulse"></span>
+      Desde 1994 · 32 años en Roquetas
+    </div>
+  </div>
+
+  <!-- Spacer pushes title block to the bottom -->
+  <div class="flex-1"></div>
+
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 pb-16 sm:pb-28 w-full">
+    <div class="max-w-3xl reveal">
+      <p class="eyebrow light mb-5 sm:mb-7" style="font-size:.6rem">C/ Real 37 · Lencería de confianza</p>
+      <h1 class="display-thin text-[2.1rem] sm:text-6xl lg:text-[5.5rem] leading-[1.12] sm:leading-[1.08] text-bone-50">
+        Desde 1994 cuidando tu <span class="accent-serif text-burgundy-200">intimidad</span><br/>
+        con estilo y confianza.
+      </h1>
+      <p class="mt-5 sm:mt-7 text-[15px] sm:text-lg text-bone-50/80 max-w-xl font-light leading-relaxed">
+        Marcas premium, asesoramiento de tallas en persona y el trato de toda la vida.
+        Una tienda en Roquetas donde se mira a los ojos — y se acierta.
+      </p>
+
+      <div class="mt-8 sm:mt-10 flex flex-wrap gap-2.5 sm:gap-3">
+        <a href="https://www.google.com/maps/search/?api=1&query=Leo+Cano+%C3%8Dntimo,+Calle+Real+37,+04740+Roquetas+de+Mar" target="_blank" rel="noopener" class="btn-primary">
+          Cómo llegar
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:+34950324351" class="btn-light">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+          950 32 43 51
+        </a>
+      </div>
+
+      <div class="mt-8 sm:mt-12 flex items-center gap-3 sm:gap-4 text-sm">
+        <div class="flex items-center gap-1 star">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+        </div>
+        <span class="text-bone-50/75"><span class="text-bone-50 font-medium">5,0 en Google</span> · Reseñas verificadas</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll cue -->
+  <div class="absolute bottom-6 left-1/2 -translate-x-1/2 scroll-cue text-bone-50/65 text-[10px] tracking-[.4em] uppercase">
+    <div class="flex flex-col items-center gap-2">
+      <span>Scroll</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ====== INTRO STRIP — marcas teaser (smooth landing from hero) ====== -->
+<section class="relative bg-ink-900 text-bone-50 py-7 border-y border-bone-50/10 overflow-hidden">
+  <div class="marquee overflow-hidden" aria-hidden="true">
+    <div class="marquee-track flex gap-12 w-max items-center text-bone-50/55 text-sm tracked">
+      <span>Calvin Klein</span><span class="text-burgundy-400">·</span>
+      <span>Lacoste</span><span class="text-burgundy-400">·</span>
+      <span>Munich</span><span class="text-burgundy-400">·</span>
+      <span>Selmark</span><span class="text-burgundy-400">·</span>
+      <span>Nuria Ferrer</span><span class="text-burgundy-400">·</span>
+      <span>Gisela</span><span class="text-burgundy-400">·</span>
+      <span>Avet</span><span class="text-burgundy-400">·</span>
+      <span>John Frank</span><span class="text-burgundy-400">·</span>
+      <span>Admas</span><span class="text-burgundy-400">·</span>
+      <span>Selene</span><span class="text-burgundy-400">·</span>
+      <span>Belty</span><span class="text-burgundy-400">·</span>
+      <span>Set</span><span class="text-burgundy-400">·</span>
+      <span>Lois</span><span class="text-burgundy-400">·</span>
+      <span>Parfums Saphir</span><span class="text-burgundy-400">·</span>
+      <span>Aznar Innova</span><span class="text-burgundy-400">·</span>
+      <!-- duplicate for seamless loop -->
+      <span>Calvin Klein</span><span class="text-burgundy-400">·</span>
+      <span>Lacoste</span><span class="text-burgundy-400">·</span>
+      <span>Munich</span><span class="text-burgundy-400">·</span>
+      <span>Selmark</span><span class="text-burgundy-400">·</span>
+      <span>Nuria Ferrer</span><span class="text-burgundy-400">·</span>
+      <span>Gisela</span><span class="text-burgundy-400">·</span>
+      <span>Avet</span><span class="text-burgundy-400">·</span>
+      <span>John Frank</span><span class="text-burgundy-400">·</span>
+      <span>Admas</span><span class="text-burgundy-400">·</span>
+      <span>Selene</span><span class="text-burgundy-400">·</span>
+      <span>Belty</span><span class="text-burgundy-400">·</span>
+      <span>Set</span><span class="text-burgundy-400">·</span>
+      <span>Lois</span><span class="text-burgundy-400">·</span>
+      <span>Parfums Saphir</span><span class="text-burgundy-400">·</span>
+      <span>Aznar Innova</span><span class="text-burgundy-400">·</span>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CATEGORÍAS — CARRUSEL ====== -->
+<section id="categorias" class="relative py-16 sm:py-24 lg:py-32">
+  <span class="l-watermark left-[-3rem] top-12 hidden sm:block" style="font-size:24rem" aria-hidden="true">L</span>
+
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12 reveal">
+      <div class="max-w-2xl">
+        <p class="eyebrow mb-5">Qué encontrarás</p>
+        <h2 class="section-title">Cinco mundos<br/>bajo <em>un mismo techo.</em></h2>
+      </div>
+      <p class="max-w-md text-ink-900/65 text-base leading-relaxed">
+        Selección cuidada. Cada categoría pensada para que salgas con la sensación de haber acertado.
+      </p>
+    </div>
+
+    <!-- Scroll carousel -->
+    <div class="scroller reveal" id="catScroller">
+      <!-- 01 · Perfumes Saphir (destacada) -->
+      <article class="cat-card relative overflow-hidden">
+        <a href="#tienda" class="block">
+          <div class="aspect-[4/5] overflow-hidden">
+            <img src="img/perfumes-saphir.jpg" loading="lazy" alt="Expositor de Parfums Saphir en Leo Cano Íntimo" class="cover w-full h-full object-cover object-center" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink-900/85 via-ink-900/35 to-ink-900/10"></div>
+            <div class="absolute inset-0 flex items-end p-6 sm:p-7 text-bone-50">
+              <div>
+                <p class="tracked text-burgundy-300 text-[10px]">01 · Aroma</p>
+                <h3 class="display text-2xl mt-2">Perfumes Saphir</h3>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 sm:p-7">
+            <p class="text-ink-900/70 text-sm leading-relaxed">Más de 200 fragancias para descubrir en tienda. Equivalencias a grandes casas.</p>
+            <p class="mt-4 text-burgundy-500 text-xs tracked">Parfums Saphir</p>
+          </div>
+        </a>
+      </article>
+
+      <!-- 02 · Lencería (foto: pared de cajas CK/Lacoste/Avet/JohnFrank) -->
+      <article class="cat-card relative overflow-hidden">
+        <a href="#tienda" class="block">
+          <div class="aspect-[4/5] overflow-hidden">
+            <img src="img/cajas.jpg" loading="lazy" alt="Pared de cajas Calvin Klein, Lacoste, John Frank y Avet en la tienda" class="cover w-full h-full object-cover object-center" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink-900/85 via-ink-900/35 to-ink-900/10"></div>
+            <div class="absolute inset-0 flex items-end p-6 sm:p-7 text-bone-50">
+              <div>
+                <p class="tracked text-burgundy-300 text-[10px]">02 · Estrella</p>
+                <h3 class="display text-2xl mt-2">Lencería y ropa interior</h3>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 sm:p-7">
+            <p class="text-ink-900/70 text-sm leading-relaxed">Mujer y hombre. Conjuntos, básicos diarios y piezas que cuentan algo.</p>
+            <p class="mt-4 text-burgundy-500 text-xs tracked">Calvin Klein · Lacoste · Selmark · Avet</p>
+          </div>
+        </a>
+      </article>
+
+      <!-- 03 · Bikinis (editorial sin foto · placeholder elegante)
+           Cuando haya foto real: sustituir <div class="editorial-cover ..."> por:
+             <img src="img/bikinis.jpg" alt="..." class="cover w-full h-full object-cover" />
+             <div class="absolute inset-0 bg-gradient-to-t from-ink-900/85 via-ink-900/35 to-ink-900/10"></div>
+      -->
+      <article class="cat-card bg-ink-900 text-bone-50 border-ink-800 overflow-hidden">
+        <a href="#tienda" class="block">
+          <div class="aspect-[4/5] overflow-hidden relative">
+            <div class="editorial-cover w-full h-full relative flex flex-col justify-between p-6 sm:p-8" style="background: linear-gradient(160deg, #761729 0%, #3f0c16 55%, #1a0d11 100%);">
+              <!-- top: number label -->
+              <p class="tracked text-burgundy-300 text-[10px]" style="opacity:.85">03 · Verano</p>
+              <!-- center: oversize quiet title -->
+              <h3 class="display-thin text-bone-50 leading-[1.05]" style="font-size:clamp(2rem, 8vw, 2.6rem)">
+                Bikinis<br/><em class="accent-serif text-burgundy-200" style="font-weight:400">y bañadores.</em>
+              </h3>
+              <!-- bottom: hairline + tagline -->
+              <div>
+                <div class="h-px bg-burgundy-300/40 mb-3"></div>
+                <p class="text-bone-50/70 text-[12px] tracking-[.18em] uppercase">Próxima temporada</p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 sm:p-7">
+            <p class="text-ink-900/70 text-sm leading-relaxed">Cortes que sientan bien y telas que aguantan el sol y el cloro. Para piscina y playa.</p>
+            <p class="mt-4 text-burgundy-500 text-xs tracked">Nuria Ferrer · Selmark · Gisela</p>
+          </div>
+        </a>
+      </article>
+
+      <!-- 04 · Homewear (foto: interior con mostrador rojo + cajas Aznar) -->
+      <article class="cat-card relative overflow-hidden">
+        <a href="#tienda" class="block">
+          <div class="aspect-[4/5] overflow-hidden">
+            <img src="img/interior-tienda.jpg" loading="lazy" alt="Interior de la tienda con mostrador rojo, calcetines y cajas de homewear Aznar Innova" class="cover w-full h-full object-cover object-center" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink-900/85 via-ink-900/30 to-ink-900/10"></div>
+            <div class="absolute inset-0 flex items-end p-6 sm:p-7 text-bone-50">
+              <div>
+                <p class="tracked text-burgundy-300 text-[10px]">04 · Casa</p>
+                <h3 class="display text-2xl mt-2">Batas y homewear</h3>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 sm:p-7">
+            <p class="text-ink-900/70 text-sm leading-relaxed">Colección con licencias Disney, Star Wars, Peanuts, Paddington y Barbie. El regalo que acierta.</p>
+            <p class="mt-4 text-burgundy-500 text-xs tracked">Aznar Innova</p>
+          </div>
+        </a>
+      </article>
+
+      <!-- 05 · Calcetines (editorial sin foto · placeholder elegante)
+           Cuando haya foto real: sustituir <div class="editorial-cover ..."> por:
+             <img src="img/calcetines.jpg" alt="..." class="cover w-full h-full object-cover" />
+             <div class="absolute inset-0 bg-gradient-to-t from-ink-900/75 via-ink-900/15 to-transparent"></div>
+             y mover el texto a position:absolute con color bone si la foto es oscura.
+      -->
+      <article class="cat-card overflow-hidden">
+        <a href="#tienda" class="block">
+          <div class="aspect-[4/5] overflow-hidden relative">
+            <div class="editorial-cover w-full h-full relative flex flex-col justify-between p-6 sm:p-8" style="background: linear-gradient(160deg, #FBF8F4 0%, #F4EFE7 60%, #E8DFD0 100%);">
+              <!-- top: number label -->
+              <p class="tracked text-burgundy-500 text-[10px]" style="opacity:.85">05 · Detalle</p>
+              <!-- center: oversize quiet title -->
+              <h3 class="display-thin text-ink-900 leading-[1.05]" style="font-size:clamp(2rem, 8vw, 2.6rem)">
+                <em class="accent-serif text-burgundy-500" style="font-weight:400">Calcetines.</em><br/>
+                Pares <span class="text-ink-900/70">que duran.</span>
+              </h3>
+              <!-- bottom: hairline + tagline -->
+              <div>
+                <div class="h-px bg-burgundy-500/30 mb-3"></div>
+                <p class="text-ink-900/55 text-[12px] tracking-[.18em] uppercase">Hombre · Mujer · Niño</p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 sm:p-7">
+            <p class="text-ink-900/70 text-sm leading-relaxed">Del básico de oficina al estampado que se nota. Hombre, mujer y niño.</p>
+            <p class="mt-4 text-burgundy-500 text-xs tracked">Calvin Klein · John Frank · Lois</p>
+          </div>
+        </a>
+      </article>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="flex items-center gap-3 text-ink-900/40 text-xs tracked mt-4 reveal">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      <span>Desliza para ver más</span>
+    </div>
+  </div>
+</section>
+
+<!-- ====== MARCAS ====== -->
+<section id="marcas" class="relative py-16 sm:py-24 lg:py-32 bg-ink-900 text-bone-50 overflow-hidden">
+  <span class="l-watermark right-[-4rem] bottom-[-8rem] hidden sm:block" style="font-size:32rem; color:#8E1B32; opacity:.08" aria-hidden="true">L</span>
+
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 reveal">
+    <p class="eyebrow light mb-5">Catálogo</p>
+    <h2 class="section-title text-bone-50 max-w-3xl">
+      Las firmas que <em>no encuentras</em> en cualquier sitio.
+    </h2>
+    <p class="mt-5 max-w-xl text-bone-50/70 leading-relaxed">
+      Si una marca está aquí, es porque la hemos probado, vestido y recomendado en persona.
+    </p>
+  </div>
+
+  <!-- Two-row infinite marquee -->
+  <div class="mt-14 marquee overflow-hidden" aria-hidden="true">
+    <div class="marquee-track flex gap-3 w-max">
+      <!-- pass 1 -->
+      <div class="flex gap-3 pr-3 shrink-0">
+        <span class="brand-pill">Calvin Klein</span>
+        <span class="brand-pill">Lacoste</span>
+        <span class="brand-pill">Munich</span>
+        <span class="brand-pill">Selmark</span>
+        <span class="brand-pill">Nuria Ferrer</span>
+        <span class="brand-pill">Gisela</span>
+        <span class="brand-pill">Avet</span>
+        <span class="brand-pill">John Frank</span>
+      </div>
+      <!-- pass 2 (duplicate) -->
+      <div class="flex gap-3 pr-3 shrink-0">
+        <span class="brand-pill">Calvin Klein</span>
+        <span class="brand-pill">Lacoste</span>
+        <span class="brand-pill">Munich</span>
+        <span class="brand-pill">Selmark</span>
+        <span class="brand-pill">Nuria Ferrer</span>
+        <span class="brand-pill">Gisela</span>
+        <span class="brand-pill">Avet</span>
+        <span class="brand-pill">John Frank</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-4 marquee overflow-hidden" aria-hidden="true" style="direction:rtl">
+    <div class="marquee-track flex gap-3 w-max" style="animation-duration:48s">
+      <div class="flex gap-3 pr-3 shrink-0" style="direction:ltr">
+        <span class="brand-pill">Admas</span>
+        <span class="brand-pill">Selene</span>
+        <span class="brand-pill">Belty</span>
+        <span class="brand-pill">Set</span>
+        <span class="brand-pill">Lois</span>
+        <span class="brand-pill">Parfums Saphir</span>
+        <span class="brand-pill">Aznar Innova</span>
+      </div>
+      <div class="flex gap-3 pr-3 shrink-0" style="direction:ltr">
+        <span class="brand-pill">Admas</span>
+        <span class="brand-pill">Selene</span>
+        <span class="brand-pill">Belty</span>
+        <span class="brand-pill">Set</span>
+        <span class="brand-pill">Lois</span>
+        <span class="brand-pill">Parfums Saphir</span>
+        <span class="brand-pill">Aznar Innova</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Featured wall (cajas) at bottom -->
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 mt-20 grid lg:grid-cols-12 gap-10 items-center reveal">
+    <div class="lg:col-span-7">
+      <div class="rounded-3xl overflow-hidden shadow-plush relative">
+        <img src="img/cajas.jpg" alt="Pared de cajas Calvin Klein, Lacoste, John Frank y Avet en la tienda" loading="lazy" class="w-full h-[420px] sm:h-[500px] object-cover" />
+        <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-ink-900/80 to-transparent"></div>
+        <div class="absolute bottom-5 left-5 stat-pill">
+          <span class="w-1.5 h-1.5 rounded-full bg-burgundy-300"></span>
+          Stock real en tienda
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-5">
+      <p class="eyebrow light mb-4">Surtido</p>
+      <h3 class="display text-3xl sm:text-4xl text-bone-50 leading-tight">Tallas, modelos y colores que sí están.</h3>
+      <p class="mt-5 text-bone-50/70 leading-relaxed max-w-md">
+        Sin promesas de "te lo pido y llega en una semana". Lo que ves en la pared, te lo pruebas y te lo llevas.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ====== LA TIENDA — Por qué visitarnos ====== -->
+<section id="tienda" class="relative py-16 sm:py-24 lg:py-32 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+    <div class="lg:col-span-6 reveal order-2 lg:order-1">
+      <div class="relative rounded-3xl overflow-hidden shadow-plush">
+        <img src="img/logo-wall.jpg" alt="Interior de Leo Cano Íntimo con el rótulo de marca y mostrador" loading="lazy" class="w-full h-[440px] sm:h-[600px] object-cover" />
+        <div class="absolute bottom-5 left-5 stat-pill">
+          <span class="w-1.5 h-1.5 rounded-full bg-burgundy-300"></span>
+          C/ Real 37 · Roquetas
+        </div>
+      </div>
+
+      <!-- Two thumb gallery below -->
+      <div class="grid grid-cols-2 gap-3 mt-3">
+        <div class="rounded-2xl overflow-hidden h-32 sm:h-44 shadow-soft">
+          <img src="img/escaparate.jpg" alt="Escaparate de Leo Cano Íntimo" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+        </div>
+        <div class="rounded-2xl overflow-hidden h-32 sm:h-44 shadow-soft">
+          <img src="img/perfumes-saphir.jpg" alt="Expositor de perfumes Parfums Saphir" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-6 reveal order-1 lg:order-2">
+      <p class="eyebrow mb-5">Por qué visitarnos</p>
+      <h2 class="section-title">
+        Lo importante <em>no se compra a ciegas.</em>
+      </h2>
+      <p class="mt-5 text-ink-900/65 max-w-xl leading-relaxed">
+        Una talla, un tejido, un corte que favorezca. Eso solo se acierta con alguien delante. Llevamos años haciéndolo.
+      </p>
+
+      <ul class="mt-10 sm:mt-12 space-y-6 sm:space-y-8">
+        <li class="flex gap-5 reveal">
+          <span class="shrink-0 w-12 h-12 rounded-full border border-burgundy-500/30 grid place-items-center text-burgundy-500">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>
+          </span>
+          <div>
+            <h3 class="display text-xl text-ink-900">Asesoramiento real, en persona</h3>
+            <p class="text-ink-900/65 text-sm mt-2 leading-relaxed max-w-md">Tallas, tejidos, qué favorece a qué cuerpo. Sin prisas y sin pasarela.</p>
+          </div>
+        </li>
+        <li class="flex gap-5 reveal">
+          <span class="shrink-0 w-12 h-12 rounded-full border border-burgundy-500/30 grid place-items-center text-burgundy-500">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </span>
+          <div>
+            <h3 class="display text-xl text-ink-900">Marcas que no están en grandes superficies</h3>
+            <p class="text-ink-900/65 text-sm mt-2 leading-relaxed max-w-md">Selmark, Avet, Nuria Ferrer, Admas, Aznar Innova... el catálogo bueno.</p>
+          </div>
+        </li>
+        <li class="flex gap-5 reveal">
+          <span class="shrink-0 w-12 h-12 rounded-full border border-burgundy-500/30 grid place-items-center text-burgundy-500">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </span>
+          <div>
+            <h3 class="display text-xl text-ink-900">Trato cercano, del barrio</h3>
+            <p class="text-ink-900/65 text-sm mt-2 leading-relaxed max-w-md">Te conocemos por tu nombre y nos acordamos de tu última compra.</p>
+          </div>
+        </li>
+        <li class="flex gap-5 reveal">
+          <span class="shrink-0 w-12 h-12 rounded-full border border-burgundy-500/30 grid place-items-center text-burgundy-500">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          </span>
+          <div>
+            <h3 class="display text-xl text-ink-900">5,0 estrellas en Google</h3>
+            <p class="text-ink-900/65 text-sm mt-2 leading-relaxed max-w-md">Clientes de toda la vida y caras nuevas que vuelven. La mejor publicidad.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ====== RESEÑAS ====== -->
+<section id="resenas" class="relative py-16 sm:py-24 lg:py-32 bg-bone-100 border-y border-black/5 overflow-hidden">
+  <span class="l-watermark left-[-5rem] top-12 hidden sm:block" style="font-size:28rem" aria-hidden="true">L</span>
+
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10">
+    <div class="text-center reveal max-w-2xl mx-auto">
+      <div class="flex justify-center mb-5"><p class="eyebrow">Reseñas verificadas</p></div>
+      <div class="flex items-center justify-center gap-1.5 star mb-4">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+      </div>
+      <h2 class="section-title">5,0 en Google.<br/>Lo que dicen <em>nuestras clientas.</em></h2>
+    </div>
+
+    <div class="mt-16 grid md:grid-cols-3 gap-5 reveal">
+      <!-- Review 1 -->
+      <figure class="rounded-3xl bg-white border border-black/8 p-7 sm:p-8 relative shadow-soft md:col-span-1">
+        <svg class="absolute top-6 right-6 text-burgundy-500/15" width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h4v6c0 3-2 5-5 5v-2c2 0 3-1 3-3H7V7zm10 0h4v6c0 3-2 5-5 5v-2c2 0 3-1 3-3h-2V7z"/></svg>
+        <div class="flex items-center gap-0.5 star mb-5">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+        </div>
+        <blockquote class="display text-2xl text-ink-900 leading-snug">
+          “Ideal, merece la pena visitarla.”
+        </blockquote>
+        <figcaption class="mt-7 flex items-center gap-3 pt-5 border-t border-black/5">
+          <div class="w-11 h-11 rounded-full bg-burgundy-50 grid place-items-center text-burgundy-500 font-medium">A</div>
+          <div>
+            <div class="text-sm font-medium text-ink-900">Ana Belén Oliván Arjona</div>
+            <div class="text-[10px] tracked text-ink-900/55 mt-0.5">Reseña de Google</div>
+          </div>
+        </figcaption>
+      </figure>
+
+      <!-- Review 2 — destacada -->
+      <figure class="rounded-3xl bg-ink-900 text-bone-50 p-7 sm:p-8 relative shadow-plush md:col-span-1">
+        <svg class="absolute top-6 right-6 text-burgundy-300/20" width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h4v6c0 3-2 5-5 5v-2c2 0 3-1 3-3H7V7zm10 0h4v6c0 3-2 5-5 5v-2c2 0 3-1 3-3h-2V7z"/></svg>
+        <div class="flex items-center gap-0.5 star mb-5">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+        </div>
+        <blockquote class="display text-3xl text-bone-50 leading-snug">
+          “La mejor lencería de Roquetas!”
+        </blockquote>
+        <figcaption class="mt-7 flex items-center gap-3 pt-5 border-t border-bone-50/10">
+          <div class="w-11 h-11 rounded-full bg-burgundy-500/30 grid place-items-center text-burgundy-100 font-medium">M</div>
+          <div>
+            <div class="text-sm font-medium text-bone-50">Manuel Cardosa</div>
+            <div class="text-[10px] tracked text-bone-50/55 mt-0.5">Reseña de Google</div>
+          </div>
+        </figcaption>
+      </figure>
+
+      <!-- Review 3 — rating only -->
+      <figure class="rounded-3xl bg-white border border-black/8 p-7 sm:p-8 relative shadow-soft md:col-span-1 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center gap-0.5 star mb-5">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.2L2 10l7.1-1.1z"/></svg>
+          </div>
+          <p class="display-thin text-5xl text-ink-900">5,0</p>
+          <p class="text-ink-900/55 text-sm mt-2">Valoración perfecta</p>
+        </div>
+        <figcaption class="mt-7 flex items-center gap-3 pt-5 border-t border-black/5">
+          <div class="w-11 h-11 rounded-full bg-burgundy-50 grid place-items-center text-burgundy-500 font-medium">L</div>
+          <div>
+            <div class="text-sm font-medium text-ink-900">Liliana Calvo Rúa</div>
+            <div class="text-[10px] tracked text-ink-900/55 mt-0.5">Reseña de Google</div>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="mt-12 text-center reveal">
+      <a href="https://www.google.com/maps/search/?api=1&query=Leo+Cano+%C3%8Dntimo,+Calle+Real+37,+04740+Roquetas+de+Mar" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm tracked text-ink-900/70 hover:text-burgundy-500 transition pb-1 border-b border-ink-900/15 hover:border-burgundy-500" style="letter-spacing:.18em">
+        Ver más reseñas en Google
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====== VISÍTANOS ====== -->
+<section id="visitanos" class="relative py-16 sm:py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 grid lg:grid-cols-12 gap-12 items-stretch">
+    <div class="lg:col-span-5 reveal">
+      <p class="eyebrow mb-5">Visítanos</p>
+      <h2 class="section-title">Te esperamos en<br/><em>C/ Real 37.</em></h2>
+      <p class="mt-5 text-ink-900/65 max-w-md leading-relaxed">A un paso del centro de Roquetas de Mar. Mucho que ver dentro.</p>
+
+      <div class="mt-12 space-y-9">
+        <div>
+          <p class="tracked text-burgundy-500 text-[10px] mb-3">Dirección</p>
+          <p class="display text-xl text-ink-900">C. Real, 37<br/>04740 Roquetas de Mar, Almería</p>
+        </div>
+        <div>
+          <p class="tracked text-burgundy-500 text-[10px] mb-3">Teléfono</p>
+          <a href="tel:+34950324351" class="display text-2xl text-ink-900 hover:text-burgundy-500 transition">950 32 43 51</a>
+        </div>
+        <div>
+          <p class="tracked text-burgundy-500 text-[10px] mb-3">Horario</p>
+          <dl class="text-ink-900/85 space-y-2 max-w-sm text-[15px]">
+            <div class="flex justify-between gap-6"><dt>Lunes – Viernes</dt><dd>10:00–13:30 · 17:00–20:00</dd></div>
+            <div class="flex justify-between gap-6"><dt>Sábado</dt><dd>10:00–13:30</dd></div>
+            <div class="flex justify-between gap-6 text-ink-900/50"><dt>Domingo</dt><dd>Cerrado</dd></div>
+          </dl>
+          <div class="mt-5 inline-flex items-center gap-2 text-sm text-burgundy-500 bg-burgundy-50 px-3 py-1.5 rounded-full">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            En verano, tardes hasta 20:30
+          </div>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Leo+Cano+%C3%8Dntimo,+Calle+Real+37,+04740+Roquetas+de+Mar" target="_blank" rel="noopener" class="btn-primary mt-4">
+          Cómo llegar
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="lg:col-span-7 reveal">
+      <div class="map-frame h-full min-h-[440px] lg:min-h-[600px] bg-bone-100">
+        <iframe
+          title="Mapa de Leo Cano Íntimo, Calle Real 37, Roquetas de Mar"
+          src="https://www.google.com/maps?q=Leo+Cano+%C3%8Dntimo,+Calle+Real+37,+04740+Roquetas+de+Mar&output=embed"
+          width="100%" height="100%" style="border:0;min-height:440px;height:100%;display:block"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== SÍGUENOS ====== -->
+<section class="relative py-20 sm:py-24 bg-ink-900 text-bone-50 overflow-hidden">
+  <span class="l-watermark right-[2rem] top-[-2rem] hidden sm:block" style="font-size:18rem; color:#8E1B32; opacity:.07" aria-hidden="true">L</span>
+
+  <div class="max-w-5xl mx-auto px-5 sm:px-8 lg:px-10 text-center reveal">
+    <div class="flex justify-center mb-5"><p class="eyebrow light">Síguenos</p></div>
+    <h2 class="section-title text-bone-50">Lo que entra cada semana,<br/><em>en tu móvil.</em></h2>
+    <p class="mt-5 text-bone-50/65 max-w-xl mx-auto leading-relaxed">
+      Novedades, colecciones de temporada y guiños del día a día.
+    </p>
+
+    <div class="mt-10 flex flex-wrap justify-center gap-4">
+      <a href="https://instagram.com/leocanointimo" target="_blank" rel="noopener" class="btn-light">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        @leocanointimo
+      </a>
+      <a href="https://facebook.com/leocanointimo" target="_blank" rel="noopener" class="btn-light">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>
+        @leocanointimo
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ====== FOOTER ====== -->
+<footer class="bg-ink-950 text-bone-50 py-16 sm:py-20">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+    <div class="grid md:grid-cols-12 gap-10">
+      <div class="md:col-span-5">
+        <a href="#top" class="inline-flex items-center">
+          <img src="img/logo-light.png" alt="Leo Cano Íntimo" class="h-16 w-auto" />
+        </a>
+        <p class="mt-5 text-sm text-bone-50/65 max-w-sm leading-relaxed">
+          Lencería, bañadores, homewear, calcetines y perfumes en Roquetas de Mar. Trato de toda la vida desde 1994.
+        </p>
+      </div>
+
+      <div class="md:col-span-3">
+        <p class="tracked text-burgundy-300 text-[10px] mb-4">Tienda</p>
+        <p class="text-sm text-bone-50/80 leading-relaxed">C. Real, 37<br/>04740 Roquetas de Mar<br/>Almería</p>
+        <a href="tel:+34950324351" class="mt-4 inline-block text-sm text-bone-50 hover:text-burgundy-300 transition">950 32 43 51</a>
+      </div>
+
+      <div class="md:col-span-2">
+        <p class="tracked text-burgundy-300 text-[10px] mb-4">Horario</p>
+        <p class="text-sm text-bone-50/80 leading-relaxed">L–V 10:00–13:30<br/>L–V 17:00–20:00<br/>Sáb 10:00–13:30<br/><span class="text-bone-50/45">Dom cerrado</span></p>
+      </div>
+
+      <div class="md:col-span-2">
+        <p class="tracked text-burgundy-300 text-[10px] mb-4">Síguenos</p>
+        <div class="flex gap-3">
+          <a href="https://instagram.com/leocanointimo" target="_blank" rel="noopener" aria-label="Instagram" class="w-10 h-10 grid place-items-center rounded-full border border-bone-50/15 text-bone-50/80 hover:text-burgundy-300 hover:border-burgundy-300 transition">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="https://facebook.com/leocanointimo" target="_blank" rel="noopener" aria-label="Facebook" class="w-10 h-10 grid place-items-center rounded-full border border-bone-50/15 text-bone-50/80 hover:text-burgundy-300 hover:border-burgundy-300 transition">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hairline-light my-12"></div>
+
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-5">
+      <p class="text-xs text-bone-50/40 tracked" style="letter-spacing:.18em">© <span id="year"></span> Leo Cano Íntimo · Todos los derechos reservados</p>
+      <a href="https://javiperezbuilds.com" target="_blank" rel="noopener" class="javi-badge">
+        <span class="dot"></span>
+        Diseñada por <span class="font-medium">Javi Pérez</span>
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Dynamic year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Mobile nav toggle
+  const btn = document.getElementById('navToggle');
+  const mobileNav = document.getElementById('mobileNav');
+  btn?.addEventListener('click', () => {
+    const open = !mobileNav.hidden;
+    mobileNav.hidden = open;
+  });
+  mobileNav?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mobileNav.hidden = true; }));
+
+  // Header background opacity on scroll
+  const hdr = document.querySelector('header');
+  const onScroll = () => {
+    if (window.scrollY > 40) hdr.classList.add('shadow-soft'); else hdr.classList.remove('shadow-soft');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+</script>
+
+</body>
+</html>
